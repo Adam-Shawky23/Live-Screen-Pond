@@ -70,11 +70,11 @@ The other three are a spotlight that travels from fish to fish, three fish that 
 
 ## Videos
 
-Click one to open it. They have no sound, because the songs are not part of this project.
+The moving pictures above are short loops. These are the longer videos, in better quality. Clicking one downloads it, because GitHub does not play video files on the page. They have no sound, because the songs are not part of this project.
 
-- [The mouse: flee, catch, play dead](media/mouse.mp4) (13 seconds)
-- [The street party](media/party.mp4) (1 minute)
-- [The slow show](media/love-me-not.mp4) (1.5 minutes)
+- [The mouse: flee, catch, play dead](https://github.com/Adam-Shawky23/Live-Screen-Pond/raw/main/media/mouse.mp4) (13 seconds)
+- [The street party](https://github.com/Adam-Shawky23/Live-Screen-Pond/raw/main/media/party.mp4) (1 minute)
+- [The slow show](https://github.com/Adam-Shawky23/Live-Screen-Pond/raw/main/media/love-me-not.mp4) (1.5 minutes)
 
 ## Install
 
